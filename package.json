@@ -1,0 +1,28 @@
+{
+  "name": "file-manager",
+  "version": "1.0.0",
+  "engines": {
+    "node": ">=24.10.0",
+    "npm": ">=10.9.2"
+  },
+  "type": "module",
+  "description": "This repository is file manager for task https://github.com/AlreadyBored/nodejs-assignments/blob/main/assignments/file-manager/assignment.md",
+  "keywords": [
+    "nodejs",
+    "file-manager"
+  ],
+  "homepage": "https://github.com/ArtyomMakarov/file-manager#readme",
+  "bugs": {
+    "url": "https://github.com/ArtyomMakarov/file-manager/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ArtyomMakarov/file-manager.git"
+  },
+  "license": "ISC",
+  "author": "Artyom Makarov",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/main.js"
+  }
+}
